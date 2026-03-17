@@ -1,5 +1,5 @@
 
-import { Mail, MessageCircle, CloudDownload, ChevronRight, Headphones } from "lucide-react";
+import { Mail, MessageCircle, CloudDownload, ChevronRight, Infinity } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import React from "react";
 
@@ -9,7 +9,7 @@ export function InstructionCard() {
       <div className="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
         <div className="p-8 md:p-12 space-y-10">
           <h2 className="text-xl font-bold text-[#0D3073] flex items-center gap-2 mb-2">
-            O que acontece agora?
+            Como acessar seus materiais:
           </h2>
           
           <div className="grid gap-8">
@@ -19,12 +19,9 @@ export function InstructionCard() {
                 <Mail className="w-6 h-6" />
               </div>
               <div className="flex flex-col">
-                <h3 className="font-bold text-gray-800 text-lg mb-1">Passo 1: Verifique seu E-mail</h3>
+                <h3 className="font-bold text-gray-800 text-lg mb-1">1. Verifique seu E-mail</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  O link de acesso exclusivo foi enviado para o e-mail que você cadastrou na compra. 
-                  <span className="block mt-1 text-sm font-semibold text-gray-400">
-                    (Lembre-se de checar a caixa de Spam ou Promoções).
-                  </span>
+                  Enviamos o link de acesso exclusivo para o e-mail cadastrado. Confira também sua caixa de <strong>Spam</strong> ou <strong>Promoções</strong>.
                 </p>
               </div>
             </div>
@@ -35,9 +32,9 @@ export function InstructionCard() {
                 <MessageCircle className="w-6 h-6" />
               </div>
               <div className="flex flex-col">
-                <h3 className="font-bold text-gray-800 text-lg mb-1">Passo 2: Mensagem no WhatsApp</h3>
+                <h3 className="font-bold text-gray-800 text-lg mb-1">2. Link via WhatsApp</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Nossa plataforma também enviou a confirmação e os detalhes do seu acesso direto no seu WhatsApp para sua comodidade.
+                  Para sua comodidade, também enviamos os detalhes do seu acesso direto no seu WhatsApp. Fique de olho na nossa mensagem!
                 </p>
               </div>
             </div>
@@ -48,9 +45,9 @@ export function InstructionCard() {
                 <CloudDownload className="w-6 h-6" />
               </div>
               <div className="flex flex-col">
-                <h3 className="font-bold text-gray-800 text-lg mb-1">Passo 3: Acesso Imediato</h3>
+                <h3 className="font-bold text-gray-800 text-lg mb-1">3. Download Imediato</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Você já pode baixar seus <strong>+200 Modelos de PEI</strong> e seus Bônus Exclusivos clicando no botão abaixo.
+                  Você já pode baixar seus <strong>+200 Modelos de PEI</strong> e todos os seus Bônus Exclusivos clicando no botão abaixo.
                 </p>
               </div>
             </div>
@@ -69,14 +66,11 @@ export function InstructionCard() {
           </div>
         </div>
 
-        {/* Support Section inside Card Footer */}
-        <div className="bg-blue-50 p-6 md:p-8 border-t border-blue-100 flex flex-col md:flex-row items-center justify-center gap-4">
-          <Headphones className="w-6 h-6 text-[#0D3073]" />
-          <p className="text-gray-700 text-center">
-            Ficou com alguma dúvida ou não encontrou o e-mail? Não se preocupe!{" "}
-            <a href="#" className="font-bold text-[#0D3073] underline hover:text-blue-800 transition-colors">
-              Clique aqui para falar com o nosso Suporte no WhatsApp.
-            </a>
+        {/* Product Benefit Section (Lifetime Access) */}
+        <div className="bg-amber-50 p-6 md:p-8 border-t border-amber-100 flex flex-col md:flex-row items-center justify-center gap-4">
+          <Infinity className="w-8 h-8 text-amber-600" />
+          <p className="text-gray-700 text-center max-w-xl">
+            <strong>Seu Acesso é Vitalício!</strong> Não se preocupe com prazos ou expirações. Você poderá baixar e consultar seus modelos de PEI sempre que precisar, para o resto da vida.
           </p>
         </div>
       </div>
