@@ -61,7 +61,7 @@ export function InstructionCard() {
               asChild
               className="w-full h-16 text-lg font-bold bg-[#10B981] hover:bg-[#059669] text-white rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2 group"
             >
-              <a href="#">
+              <a href="https://drive.google.com/drive/folders/1q_XzsCTr054EatiDTze4gnPF20EB3maQ?usp=sharing" target="_blank" rel="noopener noreferrer">
                 ACESSAR MEUS MATERIAIS AGORA
                 <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
               </a>
