@@ -22,7 +22,7 @@ export function SecurityFooter() {
         </div>
         
         <div className="text-center text-sm space-y-2">
-          <p>© {new Date().getFullYear()} Professora Sucesso - Todos os direitos reservados.</p>
+          <p>Copyright & Direitos Autorais</p>
           <p className="text-xs">Este site não faz parte do Google ou Facebook. Além disso, este site NÃO é endossado pelo Google ou Facebook de nenhuma maneira.</p>
         </div>
       </div>
