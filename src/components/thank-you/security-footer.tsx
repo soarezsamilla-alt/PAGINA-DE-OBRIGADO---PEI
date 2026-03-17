@@ -23,7 +23,7 @@ export function SecurityFooter() {
         
         <div className="text-center text-sm space-y-2">
           <p>Copyright & Direitos Autorais</p>
-          <p className="text-xs">Este site não faz parte do Google ou Facebook. Além disso, este site NÃO é endossado pelo Google ou Facebook de nenhuma maneira.</p>
+          <p className="text-xs">© 2026 ESCOLA AUTOAJUDA. Todos os direitos reservados. Este produto, incluindo todos os seus conteúdos, modelos, materiais e recursos, é protegido pelas leis de direitos autorais e outras leis de propriedade intelectual. Nenhuma parte deste produto pode ser copiada, distribuída, alterada, modificada, vendida, licenciada ou reproduzida de qualquer forma, sem a permissão expressa por escrito de ESCOLA AUTOAJUDA.</p>
         </div>
       </div>
     </footer>
