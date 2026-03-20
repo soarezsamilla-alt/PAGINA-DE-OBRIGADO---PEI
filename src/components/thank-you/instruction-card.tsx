@@ -69,7 +69,7 @@ export function InstructionCard() {
               variant="outline"
               className="w-full h-16 text-lg font-bold border-2 border-[#25D366] text-[#128C7E] hover:bg-[#25D366] hover:text-white rounded-xl transition-all duration-300 flex items-center justify-center gap-2 group shadow-sm"
             >
-              <a href="#" target="_blank" rel="noopener noreferrer">
+              <a href="https://chat.whatsapp.com/J4PECHWBFet6ZdJCws791T" target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="w-6 h-6" />
                 ACESSE O GRUPO DO WHATSAPP
               </a>
