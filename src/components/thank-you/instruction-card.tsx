@@ -53,7 +53,7 @@ export function InstructionCard() {
             </div>
           </div>
 
-          <div className="pt-6">
+          <div className="pt-6 flex flex-col gap-4">
             <Button 
               asChild
               className="w-full h-16 text-lg font-bold bg-[#10B981] hover:bg-[#059669] text-white rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2 group"
@@ -61,6 +61,17 @@ export function InstructionCard() {
               <a href="https://drive.google.com/drive/folders/1q_XzsCTr054EatiDTze4gnPF20EB3maQ?usp=sharing" target="_blank" rel="noopener noreferrer">
                 ACESSAR MEUS MATERIAIS AGORA
                 <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
+              </a>
+            </Button>
+
+            <Button 
+              asChild
+              variant="outline"
+              className="w-full h-16 text-lg font-bold border-2 border-[#25D366] text-[#128C7E] hover:bg-[#25D366] hover:text-white rounded-xl transition-all duration-300 flex items-center justify-center gap-2 group shadow-sm"
+            >
+              <a href="#" target="_blank" rel="noopener noreferrer">
+                <MessageCircle className="w-6 h-6" />
+                ACESSE O GRUPO DO WHATSAPP
               </a>
             </Button>
           </div>
